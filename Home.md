@@ -126,4 +126,46 @@ The scope includes the following key areas:
 ---
 <img width="856" height="487" alt="image" src="https://github.com/user-attachments/assets/219a425d-8d3f-44e1-a7b8-d8befbc224c9" />
 ---
-## **Timeline**
+# Timeline
+<img width="831" height="520" alt="image" src="https://github.com/user-attachments/assets/522a63b6-cc5f-4738-851a-4849935705e6" />
+---
+# Budget
+<img width="934" height="342" alt="image" src="https://github.com/user-attachments/assets/5ce1e170-7a95-4e80-942d-6839c44e4606" />
+---
+## 👥 Team Members
+
+### **1. Md Sazzad Anam Samin**
+**Role:** Team Leader, Frontend & Backend Developer, Project Analyst, Database Administrator  
+**Department:** CSE  
+**Intake:** 51  
+**Section:** 10  
+**ID:** 429  
+
+---
+
+### **2. Md Tamirul Islam Fahad**
+**Role:** UI/UX Designer, Backend Developer, Quality Assurance, Database Administrator  
+**Department:** CSE  
+**Intake:** 51  
+**Section:** 10  
+**ID:** 410  
+
+---
+
+### **3. Maherin Afroz Mim**
+**Role:** Frontend Developer, Documentation & Presentation Specialist, Database Administrator  
+**Department:** CSE  
+**Intake:** 51  
+**Section:** 10  
+**ID:** 409  
+
+---
+
+### **4. Mst. Shanta Khatun**
+**Role:** Frontend Developer, Quality Assurance, Documentation & Presentation Specialist, UI/UX Designer  
+**Department:** CSE  
+**Intake:** 51  
+**Section:** 10  
+**ID:** 430  
+
+---
