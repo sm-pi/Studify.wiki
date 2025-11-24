@@ -93,4 +93,35 @@ The scope includes the following key areas:
 - Regular updates, bug fixes, and performance improvements to ensure smooth operation.
 
 ---
+# Milestones & Tasks
+
+## 📌 Milestones
+1. Requirements Gathering & Planning  
+2. UI/UX Design  
+3. Backend Development  
+4. Mobile App Development – Core Features  
+5. Communication & Resource Sharing Module  
+6. Notice & Announcement System  
+7. Admin Tools & Moderation Features  
+8. Testing & Quality Assurance  
+9. Deployment & Documentation  
+
+---
+
+## 📌 Project Tasks & Timeline
+
+| **Tasks**                          | **Start Date** | **End Date** | **Duration (Days)** |
+|-----------------------------------|----------------|--------------|----------------------|
+| Research & Selection of Project   | 8/3/2025       | 8/9/2025     | 6                    |
+| Requirements Gathering & Planning | 8/6/2025       | 8/16/2025    | 10                   |
+| UI/UX Design                      | 8/17/2025      | 8/30/2025    | 13                   |
+| App Development Start (Backend)   | 8/31/2025      | 9/27/2025    | 27                   |
+| Development of Core Features      | 9/14/2025      | 9/27/2025    | 13                   |
+| Frontend Development Start        | 9/21/2025      | 10/4/2025    | 13                   |
+| API Integration                   | 10/5/2025      | 10/17/2025   | 12                   |
+| Develop Additional Features       | 10/15/2025     | 10/31/2025   | 16                   |
+| Testing & Quality Assurance       | 11/1/2025      | 11/14/2025   | 13                   |
+| Deployment & Documentation        | 11/15/2025     | 11/30/2025   | 15                   |
+
+---
 
