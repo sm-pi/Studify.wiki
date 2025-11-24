@@ -9,7 +9,6 @@
 ---
 
 ## 📖 Requirements & Specification
-- [Software Requirements Specification](Software-Requirements-Specification)
 - [User Stories](User-Stories)
 - [Testing](Testing)
 
