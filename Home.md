@@ -128,10 +128,10 @@ The scope includes the following key areas:
 ---
 # Timeline
 <img width="831" height="520" alt="image" src="https://github.com/user-attachments/assets/522a63b6-cc5f-4738-851a-4849935705e6" />
----
+
 # Budget
 <img width="934" height="342" alt="image" src="https://github.com/user-attachments/assets/5ce1e170-7a95-4e80-942d-6839c44e4606" />
----
+
 ## 👥 Team Members
 
 ### **1. Md Sazzad Anam Samin**
