@@ -9,7 +9,7 @@
 ---
 
 ## 📖 Requirements & Specification
-- [SRS](Software-Requirements-Specification)
+- [Software-Requirements-Specification](SRS)
 - [User Stories](User-Stories)
 - [Testing](Testing)
 
