@@ -36,3 +36,61 @@ By integrating features such as:
 Studify ensures that all members of the university community can stay informed, interact efficiently, and contribute to a more organized and engaging learning environment.
 
 Ultimately, Studify aims to bridge the communication gap between students and faculty, supporting academic success while fostering a stronger sense of community within the university.
+
+# Scope of Work
+
+The development of **Studify** involves designing, building, and deploying a dedicated social media platform exclusively for university students and faculty members, with content visibility restricted by department.  
+The scope includes the following key areas:
+
+---
+
+## 1. User Management
+- Registration and authentication for students and faculty using institutional email addresses.  
+- Profile creation with academic details such as department, year, and role (student or faculty).  
+- Students select their department during registration, which determines all content they can view.
+
+---
+
+## 2. Department-Based Content Access
+- Students will only see posts, notices, discussions, and materials related to their chosen department.  
+- Faculty can post content visible only to students in their own department.  
+- No cross-department content visibility for students unless special permission is granted by an administrator.
+
+---
+
+## 3. Communication & Collaboration
+- Department-specific discussion boards and chat groups.  
+- Faculty–student interactions restricted to their own department’s space.
+
+---
+
+## 4. Academic Resource Sharing
+- Upload and download course materials, lecture notes, and assignments for each department.  
+- Department-specific repositories ensure all resources remain relevant to each academic department.
+
+---
+
+## 5. Notice & Announcement System
+- Department-level notice boards for department-specific announcements.  
+- University-wide notices available in a separate section visible to all departments.
+
+---
+
+## 6. Content Moderation & Privacy
+- Role-based access control ensuring only authorized users can post within department areas.  
+- Moderation tools for faculty and admins to manage discussions and maintain a safe environment.
+
+---
+
+## 7. Platform Accessibility & Usability
+- Mobile-first responsive design for smartphones, tablets, and desktops.  
+- Simple navigation with automatic filtering based on the user’s department.
+
+---
+
+## 8. Deployment & Maintenance
+- Hosting on a secure and scalable server or cloud platform.  
+- Regular updates, bug fixes, and performance improvements to ensure smooth operation.
+
+---
+
