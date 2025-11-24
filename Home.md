@@ -95,7 +95,7 @@ The scope includes the following key areas:
 ---
 # Milestones & Tasks
 
-## 📌 Milestones
+## Milestones
 1. Requirements Gathering & Planning  
 2. UI/UX Design  
 3. Backend Development  
@@ -108,7 +108,7 @@ The scope includes the following key areas:
 
 ---
 
-## 📌 Project Tasks & Timeline
+## Project Tasks & Timeline
 
 | **Tasks**                          | **Start Date** | **End Date** | **Duration (Days)** |
 |-----------------------------------|----------------|--------------|----------------------|
@@ -125,4 +125,5 @@ The scope includes the following key areas:
 
 ---
 <img width="856" height="487" alt="image" src="https://github.com/user-attachments/assets/219a425d-8d3f-44e1-a7b8-d8befbc224c9" />
-
+---
+## **Timeline**
